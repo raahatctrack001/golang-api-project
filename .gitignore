@@ -1,0 +1,26 @@
+# Go build artifacts
+*.exe
+*.test
+*.out
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Dependency directories
+vendor/
+
+# Go module files
+/go.sum
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+#certificates
+*.pem
+# Environment files
+.env
